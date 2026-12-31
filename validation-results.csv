@@ -1,0 +1,4 @@
+Test Case,Expected Result,Observed Result,Status
+Exact duplicate removal,No exact duplicate rows remain,0 exact duplicate rows found,PASS
+Invalid dates and missing prices,No invalid dates or missing prices in accepted records,0 invalid dates and 0 missing prices,PASS
+Revenue calculation,Revenue equals quantity multiplied by unit price for non-returned records,Revenue column created and checked,PASS

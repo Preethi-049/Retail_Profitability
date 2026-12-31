@@ -1,0 +1,8 @@
+Check,Result
+Original row count,525
+Exact duplicate rows removed,25
+Rows after duplicate removal,500
+Invalid date records,10
+Missing unit price records,8
+Quarantined records,17
+Final accepted records,483
