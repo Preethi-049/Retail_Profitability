@@ -1,5 +1,8 @@
 # Retail Profitability Analysis
 
+SWYNEX Technologies – Data Analyst Internship
+Task 01: Cleaning and Validating the data
+
 ## Project Overview
 This project focuses on cleaning and validating simulated retail transaction data to support retail profitability analysis. It involves identifying data quality issues, preparing reliable transaction records, and documenting the decisions made during the cleaning process.
 
